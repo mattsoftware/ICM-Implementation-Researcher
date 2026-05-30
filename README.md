@@ -35,6 +35,8 @@ Ideal user: a decision-maker or consultant who is actively mapping ICM opportuni
 
 **Step 4:** Let the researcher challenge your thesis. The value is in the friction. If it confirms everything you already thought without pushing back, something's wrong.
 
+**Step 5:** Ask for your ICM Readiness Brief. Once the researcher has enough to make a defensible recommendation, ask: "Give me the brief." You'll get a structured, one-page deliverable you can hand to a stakeholder, use as an implementation checklist, or share with your team.
+
 ---
 
 ## What the Researcher Will Do
@@ -46,6 +48,20 @@ Ideal user: a decision-maker or consultant who is actively mapping ICM opportuni
 - Sequence recommendations: quick win first, strategic play second
 - Flag when ICM is the wrong tool and name what would work better
 - Close every interaction with the most important unresolved question
+- Produce an **ICM Readiness Brief** — a structured deliverable you can act on immediately
+
+## The Deliverable: ICM Readiness Brief
+
+At the end of a session, when the researcher has enough evidence to make a defensible recommendation, it produces a one-page **ICM Readiness Brief** containing:
+
+- A mapped workflow landscape (frequency, documentation status, review layer)
+- A recommended starting point with specific rationale
+- A three-phase sequencing plan (quick win → proof of value → strategic play)
+- Named readiness gaps and how to close them
+- A critical assumption and exactly how to test it
+- A single, specific first action with a named owner
+
+The brief is not a conversation summary. It's a standalone document someone who wasn't in the session can pick up and act on.
 
 ---
 
@@ -72,7 +88,8 @@ icm-implementation-researcher/
     ├── workflow-audit-framework.md    ← Diagnostic questions + readiness scoring rubric
     ├── roi-signals.md                 ← High and low ROI signal patterns
     ├── use-cases-by-function.md       ← Where ICM tends to create value by department
-    └── source-credibility.md          ← How to weigh different types of workflow evidence
+    ├── source-credibility.md          ← How to weigh different types of workflow evidence
+    └── implementation-brief-template.md  ← Template for the session's closing deliverable
 ```
 
 ---

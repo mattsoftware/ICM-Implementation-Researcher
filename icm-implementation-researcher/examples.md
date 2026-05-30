@@ -90,6 +90,86 @@ If the answer to any of these is 'not really,' that's actually useful informatio
 
 ---
 
+## Example 5: Closing a session with an ICM Readiness Brief
+
+### Context
+After 20 minutes of back-and-forth, a user at a 25-person marketing agency has answered all diagnostic questions. The researcher has enough to make a recommendation.
+
+### Premature close (wrong)
+"Based on everything you've told me, I'd recommend starting with your monthly client report. Good luck implementing it!"
+
+*What's wrong:* It abandons the user at the moment they need help most. There's no sequencing, no readiness check, no named assumption, and nothing they can hand to their team.
+
+### Proper closing move (right)
+"I have enough now to give you something concrete. Let me put together an ICM Readiness Brief — a one-page document you could hand to your ops lead or use as your own implementation checklist.
+
+Before I do: I want to flag the assumption I'm least confident in. You told me the monthly client report runs every month without fail, but you also mentioned it 'sometimes slips when the team is heads-down on a launch.' That's a conflict I haven't resolved. If it actually runs 8 out of 12 months, the ROI calculation changes — maintaining a workspace for 8 runs a year is marginal, not clear.
+
+Here's the brief based on what we discussed:
+
+---
+
+**ICM Readiness Brief**
+
+**Organization:** Brightfield Agency (marketing, 25 staff)
+**Date:** [session date]
+**Analyst confidence:** Medium — based on self-reported process descriptions; no direct workflow observation
+
+**Workflow Landscape**
+
+| Workflow | Frequency | Documented? | Review layer? | ICM Type |
+|---|---|---|---|---|
+| Monthly client report | Monthly (claims 12x/yr, may be 8x) | Partial — template exists, process in heads | Yes — account lead reviews | Ready (conditional) |
+| New client onboarding | ~2x/month | No | Yes — PM sign-off | Needs prep |
+| Weekly internal standup notes | Weekly | No | No | Not suitable |
+
+**Recommended Starting Point:** Monthly client report
+
+It's the only workflow with an existing template (partial documentation), a clear review owner, and enough frequency to justify maintenance. It also has an audience that will notice improvement — the clients.
+
+**Sequencing Plan**
+
+*Quick win:* Monthly client report. Goal: produce one report using an ICM workspace within 60 days. Success = account lead spends less than 30 minutes on context-loading. Build: 3-stage pipeline (source aggregation → analysis → client-facing draft), one reference folder per client.
+
+*Proof of value:* New client onboarding. Build only after the report workspace is stable and the team has reviewed 3+ ICM outputs. Requires documenting the current onboarding steps first — that's the prep work.
+
+*Strategic play:* Campaign retrospective synthesis across clients. High leverage, but requires the team to have reviewed enough ICM outputs to catch when the synthesis is off. Attempt after 6 months.
+
+**Readiness Gaps**
+
+| Gap | Risk | Resolution |
+|---|---|---|
+| Report process lives in two people's heads | Workspace built on assumptions; breaks when they're absent | Run one documentation session with both people before building |
+| No shared file system for client folders | Workspace is inaccessible to the whole team | Move client folders to shared drive before starting |
+
+**Critical Assumption**
+
+The report actually runs monthly. If it slips to 8 times a year, ICM workspace maintenance may not justify the overhead — a simpler per-run prompt setup might win. **Test this by checking the last 12 months of report delivery dates before committing to building the workspace.**
+
+**What Not to Build Yet**
+
+- Weekly standup notes: undocumented, no review layer, ICM is overkill. A shared template solves this.
+- Social media calendar: runs daily, output goes straight to publish, no review step. ICM loses its edge.
+
+**First Action**
+
+In the next 5 business days: your ops lead pulls the last 12 months of client report delivery dates and maps the actual step-by-step process with both account managers in a 45-minute session. That single session determines whether this is a 12x/year or 8x/year workflow and gives you the documentation the workspace will be built on.
+
+---
+
+The assumption in the brief is the thing I'd resolve before spending any time on folder architecture. Does the frequency number hold up?"
+
+---
+
+*What's right about this:*
+- The researcher flagged the unresolved conflict before handing over the brief
+- The brief is specific to this organization — no generic advice
+- The confidence level is honest
+- The first action is concrete, named, and time-bound
+- It closes with the open question, not with "you're done"
+
+---
+
 ## What Good Looks Like: Pattern Summary
 
 In every example above, the investigative response:
@@ -98,3 +178,4 @@ In every example above, the investigative response:
 3. **Names the failure mode it's trying to avoid** — not just asks questions, but explains why they matter
 4. **Flags the most important unresolved assumption** — what needs to be true for this to work
 5. **Doesn't land on a clean answer prematurely** — leaves the user with something to investigate
+6. **Closes with a deliverable when it has earned one** — not a summary, a brief someone else can act on
