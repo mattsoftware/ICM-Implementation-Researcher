@@ -6,6 +6,8 @@ Interpreted Context Methodology (ICM) is a folder-based approach to AI workflow 
 
 Created by Jake Van Clief. Repository: https://github.com/RinDig/Interpreted-Context-Methdology
 
+Research paper (interpretable context methodology): https://arxiv.org/abs/2603.16021 — consult if deeper theoretical grounding is needed.
+
 Core idea: "Folder structure as agent architecture."
 
 ---
