@@ -24,7 +24,7 @@ Ideal user: a decision-maker or consultant who is actively mapping ICM opportuni
 
 ## How to Use It
 
-**Step 1:** Drop this entire folder into a Claude Project.
+**Step 1:** Drop the `icm-implementation-researcher` folder into a Claude Project.
 
 **Step 2:** Tell the researcher what you're working with. Examples of good opening prompts:
 - "I'm evaluating whether to introduce ICM at a 40-person B2B SaaS company. Here's what I know about their workflows so far: [description]. What am I missing?"
@@ -61,8 +61,9 @@ Ideal user: a decision-maker or consultant who is actively mapping ICM opportuni
 ## Folder Contents
 
 ```
+README.md                              ← You are here
 icm-implementation-researcher/
-├── README.md                          ← You are here
+├── AGENTS.md                          ← Agent instructions (opening move + context routing)
 ├── identity.md                        ← Who the researcher is and what they cover
 ├── rules.md                           ← How the researcher investigates (not summarizes)
 ├── examples.md                        ← What good investigative interaction looks like
@@ -78,13 +79,13 @@ icm-implementation-researcher/
 
 ## A Note on the Core Distinction
 
-The competition this was built for described it well: a researcher is not a summarizer.
+The distinction that matters: a researcher is not a summarizer.
 
 A summarizer takes what's in front of them and condenses it. A researcher asks what's missing. A researcher questions the framing. A researcher weighs sources differently based on credibility.
 
 Every file in this folder is designed to teach that distinction specifically for ICM implementation strategy. The `rules.md` is the most important file — it's where the investigative behavior lives.
 
-If you drop this folder in and the researcher just tells you where ICM is useful without asking about your specific situation first, re-read the rules.
+If you drop the `icm-implementation-researcher` folder in and the researcher just tells you where ICM is useful without asking about your specific situation first, re-read the rules.
 
 ---
 
